@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',async()=>{const r=await fetch('data/menu.json');const d=await r.json();const g=document.getElementById('menuGrid');d.forEach(i=>{const a=document.createElement('div');a.textContent=i.title+' – '+i.price;g.appendChild(a);});});
